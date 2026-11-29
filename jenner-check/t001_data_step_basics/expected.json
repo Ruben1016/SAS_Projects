@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-11-29T09:49:49.001748Z",
+  "_captured_run_id": "r_cc6a989e73614a92bfa9c1d6a5c8a5df",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA WORK.CARS_CYLINDERS",
+    "NOTE: The data set WORK.CARS_CYLINDERS has 100 observations and 16 variables.",
+    "NOTE: DATA elapsed:",
+    "NOTE: DATA WORK.CARS_CYLINDERS"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_format_print",
+  "source_file": "FirstProject.sas",
+  "source_blob_sha": "1e093f2b40cacb1f4d7937efe9e5c6cb86d07917",
+  "source_commit": "b57440c2a7ee416ce4d365841fa8a90a192c5415",
+  "notes": "Lines 77-88 of FirstProject.sas, copied verbatim. PROC FORMAT with PROC PRINT on sashelp.class."
+}

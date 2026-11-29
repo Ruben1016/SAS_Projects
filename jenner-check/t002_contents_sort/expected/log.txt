@@ -1,0 +1,23 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* proc contents */
+5
+6          proc contents data = sashelp.air;
+7          run;
+NOTE: PROC CONTENTS data=SASHELP.AIR
+
+8
+9          /* proc sort */
+10
+11         proc sort data = sashelp.cars out = cars;
+12         by Model;
+13         run;
+NOTE: SASHELP.CARS is a stand-in: its values are generated, not the documented 2004 model-year data.
+NOTE: PROC SORT data=SASHELP.CARS
+
+NOTE: There were 100 observations read from the data set SASHELP.CARS.
+NOTE: The data set WORK.CARS has 100 observations and 15 variables.
+NOTE: PROC SORT statement used.
+14
