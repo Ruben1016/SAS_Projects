@@ -1,0 +1,24 @@
+                                                   The Jenner System               09:49 Sunday, November 29, 2026     1
+
+                                Obs    Name       Sex            Age    Height    Weight
+
+                                  1    Amir       Male          Teen     61.2       95.0
+                                  2    Bethany    Female        Teen     63.8      105.0
+                                  3    Carlos     Male      Pre Teen     58.5       88.0
+                                  4    Diana      Female    Pre Teen     53.0       62.5
+                                  5    Ethan      Male          Teen     68.0      130.0
+                                  6    Fiona      Female        Teen     60.5       92.0
+                                  7    George     Male          Teen     65.5      115.0
+                                  8    Hannah     Female    Pre Teen     57.0       78.0
+                                  9    Ivan       Male      Pre Teen     55.8       72.0
+                                 10    Julia      Female        Teen     64.0      108.0
+                                 11    Kevin      Male          Teen     70.5      145.0
+                                 12    Lily       Female        Teen     62.0       97.5
+                                 13    Marco      Male      Pre Teen     59.3       85.0
+                                 14    Nadia      Female        Teen     61.8       93.0
+                                 15    Oscar      Male          Teen     67.2      128.0
+                                 16    Priya      Female    Pre Teen     55.5       75.0
+                                 17    Quinn      Male          Teen     63.0      100.0
+                                 18    Rosa       Female    Pre Teen     52.5       58.0
+                                 19    Samuel     Male          Teen     66.0      120.0
+
